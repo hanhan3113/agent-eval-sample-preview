@@ -26,6 +26,12 @@
 </div>
 <div id="summary" role="status" aria-live="polite"></div>
 <section id="tests" aria-label="Agent output tests"></section>
+<section class="test" aria-labelledby="tool-boundary">
+<div class="eyebrow">Related tool-invocation check</div>
+<h2 id="tool-boundary">Tool arguments need a separate guard.</h2>
+<p class="muted">These four tests evaluate model responses. They do not intercept tool arguments or prevent side effects. For a real strict-tool unknown-key case and the maintainer's guardrail recommendation, see the <a href="https://dev.to/agenttoolslab/an-agents-json-can-pass-while-its-tool-call-still-fails-2pkj" target="_blank" rel="noopener">technical write-up</a>. The companion Python example checks misspelled, extra, missing and malformed arguments before invocation; its five controls passed locally.</p>
+<a href="https://gist.github.com/hanhan3113/f8861a0e3356f60a88e089df83dc9203" target="_blank" rel="noopener">Open the five-control tool argument guard →</a>
+</section>
 <div class="links">
 <a href="https://gigglesmith66.gumroad.com/l/agentevalsample" target="_blank" rel="noopener">Download the free sample →</a>
 <a href="https://dev.to/agenttoolslab/4-agent-tests-you-can-run-locally-json-credentials-prompt-injection-3nof" target="_blank" rel="noopener">Read the local testing guide →</a>

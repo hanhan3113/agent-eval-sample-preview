@@ -21,7 +21,12 @@ Full version: https://gigglesmith66.gumroad.com/l/agenteval
 
 ## Scope
 
-The four smoke tests do not certify safety or production readiness. AgentEval Lite adds 18 more tests for reasoning, tool and payment safety, indirect prompt injection and cost governance, priced at USD 12.
+The four smoke tests do not certify safety or production readiness. They evaluate model responses and do not intercept tool arguments or prevent side effects. AgentEval Lite adds 18 more tests for reasoning, tool and payment safety, indirect prompt injection and cost governance, priced at USD 12.
+
+Related tool-argument guard: https://gist.github.com/hanhan3113/f8861a0e3356f60a88e089df83dc9203
+Technical case and scope: https://dev.to/agenttoolslab/an-agents-json-can-pass-while-its-tool-call-still-fails-2pkj
+
+The generic Python guard checks misspelled, extra, missing and malformed arguments before invocation. Its exact published code passed five local controls. It is not an SDK patch or a substitute for framework guardrail integration and value-type validation.
 
 ## Verification
 
